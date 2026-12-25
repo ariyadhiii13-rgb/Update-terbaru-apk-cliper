@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">ClipViral</string>
+    <string name="app_subtitle">Salin, tempel, dan bagikan teks dengan cepat</string>
+    <string name="text_hint">Tempel atau ketik teks di sini</string>
+    <string name="paste_clipboard">Tempel</string>
+    <string name="copy_text">Salin</string>
+    <string name="share_text">Bagikan</string>
+    <string name="clear_text">Hapus</string>
+    <string name="clipboard_empty">Clipboard kosong</string>
+    <string name="pasted">Teks berhasil ditempel</string>
+    <string name="copied">Teks berhasil disalin</string>
+    <string name="nothing_to_copy">Tidak ada teks untuk disalin</string>
+    <string name="nothing_to_share">Tidak ada teks untuk dibagikan</string>
 </resources>
